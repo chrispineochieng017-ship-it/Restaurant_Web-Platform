@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#183c32">
+  <meta name="description" content="Browse Kenyan favourites, Swahili-inspired dishes, fresh juices and more at Taste of Kenya.">
+  <title>Our Menu | Taste of Kenya</title><link rel="icon" href="assets/food-fallback.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/site.js"></script><script type="module" src="js/menu.js"></script>
+</head>
+<body><div id="site-header"></div><main>
+  <section class="page-hero page-hero--menu"><div class="container"><p class="eyebrow eyebrow--light">Made fresh, shared generously</p><h1>A menu with<br><em>a little of Kenya.</em></h1><p>Familiar favourites, coastal inspiration and something delicious for every appetite.</p></div></section>
+  <section class="section menu-page"><div class="container">
+    <div class="menu-disclaimer"><span aria-hidden="true">✳</span><p><strong>Sample menu:</strong> These demonstration dishes, prices and availability can be changed by a restaurant administrator.</p></div>
+    <div class="featured-row"><div><p class="eyebrow">Kitchen favourites</p><h2>A few to start <em>with.</em></h2></div><div id="menu-featured" class="featured-mini-grid"></div></div>
+    <div class="menu-tools">
+      <label class="search-field"><span class="sr-only">Search menu</span><span aria-hidden="true">⌕</span><input id="menu-search" type="search" placeholder="Search dishes or ingredients"></label>
+      <label><span class="sr-only">Filter by category</span><select id="category-filter"><option value="">All categories</option></select></label>
+      <label><span class="sr-only">Sort menu</span><select id="sort-filter"><option value="featured">Sort: Recommended</option><option value="price-asc">Price: Low to high</option><option value="price-desc">Price: High to low</option><option value="name-asc">Name: A to Z</option></select></label>
+      <label class="check-filter"><input id="available-filter" type="checkbox"><span>Available only</span></label>
+      <button class="filter-toggle" id="filter-toggle" type="button" aria-expanded="false">More filters <span aria-hidden="true">⌄</span></button>
+    </div>
+    <div class="price-filters" id="price-filters"><label>Min price <span class="price-input"><span>KES</span><input id="min-price" type="number" min="0" placeholder="0"></span></label><label>Max price <span class="price-input"><span>KES</span><input id="max-price" type="number" min="0" placeholder="No limit"></span></label><button class="text-link" id="clear-filters" type="button">Clear all filters</button></div>
+    <div class="results-bar"><p id="menu-result-count" aria-live="polite">Loading our menu…</p><div class="category-pills" id="category-pills" aria-label="Filter menu categories"></div></div>
+    <div id="menu-grid" class="food-grid" data-page-content><div class="loading-state">Setting the table<span class="loading-dots">...</span></div></div>
+    <div class="load-more-wrap"><button id="load-more" class="button button--outline" type="button" hidden>Show more dishes <span aria-hidden="true">↓</span></button></div>
+  </div></section>
+</main><div id="site-footer"></div><div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div></body></html>

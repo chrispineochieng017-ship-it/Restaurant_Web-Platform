@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" role="img" aria-label="Taste of Kenya dish illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f0e2ca"/>
+      <stop offset="1" stop-color="#dfc99f"/>
+    </linearGradient>
+    <radialGradient id="plate">
+      <stop offset="0" stop-color="#fffdf7"/>
+      <stop offset="1" stop-color="#e7dfd0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="640" fill="url(#bg)"/>
+  <circle cx="450" cy="320" r="205" fill="#b68e4a" opacity=".18"/>
+  <circle cx="450" cy="312" r="178" fill="url(#plate)" stroke="#fff" stroke-width="10"/>
+  <path d="M340 340c16-73 80-112 146-89 45 15 74 52 70 95-5 55-69 82-128 67-55-14-101-28-88-73z" fill="#8b4b2d"/>
+  <path d="M373 291c38-28 91-25 125 3-10 34-48 54-91 46-21-4-34-22-34-49z" fill="#cfaa5d"/>
+  <path d="M315 385c26-42 66-49 90-17 22 30 3 68-34 74-38 6-74-22-56-57z" fill="#42674a"/>
+  <circle cx="520" cy="380" r="14" fill="#bd583d"/>
+  <circle cx="550" cy="357" r="10" fill="#d9a24c"/>
+  <text x="450" y="540" fill="#29463a" font-family="Georgia,serif" font-size="30" text-anchor="middle">Taste of Kenya</text>
+</svg>

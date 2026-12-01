@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183c32">
+  <meta name="description" content="Request a table at Taste of Kenya. Reservation availability is confirmed by the restaurant.">
+  <title>Reservations | Taste of Kenya</title>
+  <link rel="icon" href="assets/food-fallback.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/site.js"></script>
+  <script type="module" src="js/reservations.js"></script>
+</head>
+<body>
+  <div id="site-header"></div>
+  <main>
+    <section class="page-hero page-hero--reservations">
+      <div class="container">
+        <p class="eyebrow eyebrow--light">We’ll save you a place</p>
+        <h1>Gather around<br><em>our table.</em></h1>
+        <p>Tell us when you’d like to visit. This demo stores your request in this browser; the restaurant will need to confirm availability.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container split-form-layout">
+        <div class="form-intro">
+          <p class="eyebrow">A seat is waiting</p>
+          <h2>Make it a meal<br>to <em>remember.</em></h2>
+          <p>Whether it’s a family lunch, a catch-up with friends or a special evening, we’d be delighted to host you.</p>
+          <div class="form-note">
+            <span>◷</span>
+            <div><strong>Every day, 8 am – 10 pm</strong><p>Sample opening hours. Reservation requests are not confirmed until the restaurant replies.</p></div>
+          </div>
+        </div>
+        <div id="reservation-area" data-page-content>
+          <form id="reservation-form" class="form-card">
+            <h3>Request a reservation</h3>
+            <div class="form-grid">
+              <label class="field field--full">Full name<input name="name" autocomplete="name" required minlength="2" maxlength="80"></label>
+              <label class="field">Phone number<input name="phone" type="tel" autocomplete="tel" required pattern=".{7,20}" title="Enter a phone number 7 to 20 characters long."></label>
+              <label class="field">Email address<input name="email" type="email" autocomplete="email" required></label>
+              <label class="field">Date<input name="date" type="date" required></label>
+              <label class="field">Time
+                <select name="time" required>
+                  <option value="">Choose a time</option><option>8:00 am</option><option>9:00 am</option><option>10:00 am</option><option>11:00 am</option><option>12:00 pm</option><option>1:00 pm</option><option>2:00 pm</option><option>3:00 pm</option><option>4:00 pm</option><option>5:00 pm</option><option>6:00 pm</option><option>7:00 pm</option><option>8:00 pm</option><option>9:00 pm</option>
+                </select>
+              </label>
+              <label class="field">Number of guests
+                <select name="guests" required>
+                  <option value="">Select</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option value="9+">9 or more</option>
+                </select>
+              </label>
+              <label class="field field--full">Special requests <span class="optional">(optional)</span><textarea name="requests" rows="3" maxlength="400" placeholder="A high chair, dietary needs, a little celebration…"></textarea></label>
+            </div>
+            <p class="form-disclaimer">Your request is saved locally for this demonstration. Actual table availability must be confirmed by the restaurant.</p>
+            <button class="button button--green button--wide" type="submit">Request a table <span aria-hidden="true">→</span></button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
